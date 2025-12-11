@@ -1,4 +1,13 @@
-# auto-cleaner
+
+# Auto-cleaner
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![Status](https://img.shields.io/badge/Status-Stable-success)
+![Platform](https://img.shields.io/badge/Platform-macOS%20%7C%20Linux%20%7C%20Windows-lightgrey)
+
+A minimal, universal auto-cleaner helper script with a clear, ultra-structured implementation.
+
 
 A minimal, universal auto-cleaner helper script with a clear, ultra-structured implementation.
 
